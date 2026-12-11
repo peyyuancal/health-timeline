@@ -1,0 +1,7 @@
+MY HEALTH TIMELINE — Android web app
+
+For home-screen installation: publish all the files in this folder together on an HTTPS static web host (for example GitHub Pages). Open the published URL in Chrome on Android, tap the three-dot menu, then Install app or Add to Home screen. Once the page and service worker have loaded, it can work offline. The host serves the app files; it does not receive your log entries. No account or server database is used by the app.
+
+Data is stored in localStorage on the browser/origin used to access the app. It is not synchronized across devices. Clearing site data, uninstalling, changing the URL or using a different browser may cause your log to be lost or appear empty. Export JSON regularly and import it to restore. CSV is for analysis, not import. Import merges new IDs and leaves existing IDs unchanged. A standalone downloaded HTML version may work on Android if the browser supports local files and storage, but Android file viewers may disable scripts or storage. Use the hosted version for regular use. Do not rely on this as your only medical record.
+
+To use GitHub Pages: create a repository, upload the files from this folder at the repository root, open Settings > Pages, select Deploy from a branch, choose main and / (root), and save. Visit the published URL after deployment. Do not upload any exported CSV or JSON containing personal information.
